@@ -1,13 +1,13 @@
 {
   "name": "@atls/webpack-source-map",
   "version": "1.0.0",
-  "license": "BSD-3-Clause",
-  "type": "module",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/atls/utils.git",
     "directory": "packages/webpack-source-map"
   },
+  "license": "BSD-3-Clause",
+  "type": "module",
   "main": "src/index.ts",
   "files": [
     "dist"
