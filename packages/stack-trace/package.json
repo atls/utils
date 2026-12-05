@@ -1,6 +1,6 @@
 {
   "name": "@atls/stack-trace",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/atls/utils.git",
@@ -18,7 +18,7 @@
     "postpack": "rm -rf dist"
   },
   "dependencies": {
-    "@atls/webpack-source-map": "workspace:1.0.0",
+    "@atls/webpack-source-map": "workspace:1.0.1",
     "stack-utils": "2.0.6"
   },
   "devDependencies": {
